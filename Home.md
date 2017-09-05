@@ -15,6 +15,10 @@ Install yeoman
 
 `npm install -g yo`
 
+Install module for angular js 
+
+`http://zuperdev.blogspot.it/2014/07/install-yo-yeoman-in-ubuntu-1404.html`
+
 
 
 
